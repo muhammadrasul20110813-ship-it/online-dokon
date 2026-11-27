@@ -226,6 +226,14 @@ a {
   font-size: 1.4rem;
   font-weight: 800;
   color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+/* === Bo'lib to'lash yozuvi === */
+.product-nasiya {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
   margin-bottom: 14px;
 }
 
@@ -241,11 +249,15 @@ a {
   font-weight: 600;
   cursor: pointer;
   text-align: center;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .product-btn:hover {
   background-color: var(--primary-dark);
+}
+
+.product-btn.qoshildi {
+  background-color: #16A34A;
 }
 
 /* === Footer === */
@@ -256,6 +268,37 @@ a {
   color: var(--text-muted);
   font-size: 0.9rem;
   border-top: 1px solid var(--border-color);
+}
+
+/* === Savat tugmasi va pastki bildirishnoma (toast) === */
+.savat-holati {
+  color: var(--primary-color);
+  background-color: rgba(31, 111, 235, 0.08);
+}
+
+.savat-xabar {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 16px);
+  background-color: var(--text-color);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 200;
+  max-width: calc(100% - 32px);
+  text-align: center;
+}
+
+.savat-xabar.korsatish {
+  opacity: 1;
+  transform: translate(-50%, 0);
 }
 
 /* === Mobil moslashuvchanlik (600px dan tor ekranlarda) === */
