@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechMarket — Savat</title>
+  <!-- Umumiy stillar fayli -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header bo'limi -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">TechMarket</a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="katalog.html" class="nav-link">Katalog</a>
+        <a href="index.html#mahsulotlar" class="nav-link">Ommabop</a>
+        <a href="admin.html" class="nav-link" id="adminLink">Admin kirish</a>
+        <a href="admin.html" class="nav-link admin-qoshish hidden" id="adminQoshish">＋ Mahsulot qo‘shish</a>
+        <a href="savat.html" class="nav-link savat-holati active">Savat (<span id="savat-soni">0</span>) — <span id="savat-jami">0</span> so‘m</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Savat banner bo'limi -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <h1 class="hero-title">Sizning savatingiz</h1>
+        <p class="hero-subtitle">Tanlangan mahsulotlar brauzer xotirasida saqlanadi — sahifa almashsa ham yo‘qolmaydi.</p>
+        <a href="katalog.html" class="hero-btn">Katalogga qaytish</a>
+      </div>
+    </section>
+
+    <!-- Savat ro'yxati: satrlar script.js tomonidan yaratiladi -->
+    <section class="section">
+      <h2 class="section-title">Tanlangan mahsulotlar (<span id="savat-miqlor">0</span>)</h2>
+      <div id="savat-royxat" class="savat-royxat"></div>
+
+      <div class="savat-yakuniy-quti">
+        <p class="savat-yakuniy-yozuv">Jami summa</p>
+        <p class="savat-yakuniy" id="savat-yakuniy">0 so‘m</p>
+        <button type="button" class="savat-tozalash" id="savat-tozalash">Savatni tozalash</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer bo'limi -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TechMarket. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- JSON va localStorage bilan ishlovchi skript -->
+  <script src="script.js"></script>
+</body>
+</html>

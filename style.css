@@ -301,6 +301,290 @@ a {
   transform: translate(-50%, 0);
 }
 
+/* === Savat sahifasi === */
+.savat-royxat {
+  display: grid;
+  gap: 12px;
+}
+
+.savat-satr {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.savat-nomi {
+  flex: 1;
+  font-weight: 600;
+}
+
+.savat-summa {
+  font-weight: 800;
+  color: var(--primary-color);
+  white-space: nowrap;
+}
+
+.savat-ochirish {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background-color: var(--bg-color);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.savat-ochirish:hover {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.savat-bosh {
+  background-color: var(--surface-color);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.savat-yakuniy-quti {
+  margin-top: 22px;
+  padding: 20px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.savat-yakuniy-yozuv {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.savat-yakuniy {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  flex: 1;
+}
+
+.savat-tozalash {
+  padding: 10px 18px;
+  border: 1px solid #fca5a5;
+  border-radius: 10px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.savat-tozalash:hover {
+  background-color: #fee2e2;
+}
+
+/* === Yashirish (admin kirish holatiga qarab) === */
+.hidden {
+  display: none !important;
+}
+
+/* === Rangli va qo'shimcha ma'lumotli mahsulot kartochkasi === */
+.product-card.rangli {
+  --mahsulot-rang: var(--primary-color);
+  border-color: color-mix(in srgb, var(--mahsulot-rang) 35%, var(--border-color));
+}
+
+.product-card.rangli .product-thumb {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--mahsulot-rang) 18%, #ffffff),
+    color-mix(in srgb, var(--mahsulot-rang) 42%, #ffffff)
+  );
+}
+
+.product-card.rangli .product-price {
+  color: var(--mahsulot-rang);
+}
+
+.rang-nuqta {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  top: 8px;
+  right: 8px;
+}
+
+.product-thumb {
+  position: relative;
+}
+
+.izoh-yozuv {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.qoshimcha-yozuv {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.eski-narx {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* === Admin paneli === */
+.admin-karta {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-forma {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+}
+
+.admin-forma label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  align-self: end;
+}
+
+.admin-forma input[type="text"],
+.admin-forma input[type="number"],
+.admin-forma input[type="password"],
+.admin-forma select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  font: inherit;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+}
+
+.admin-forma input:focus,
+.admin-forma select:focus {
+  outline: 2px solid rgba(31, 111, 235, 0.35);
+  border-color: var(--primary-color);
+}
+
+.rang-qatori,
+.belgi-qatori {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.rang-qatori input[type="color"] {
+  width: 54px;
+  height: 40px;
+  padding: 2px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background-color: var(--bg-color);
+  cursor: pointer;
+}
+
+.belgi-qatori label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.admin-xato {
+  grid-column: 1 / -1;
+  color: #b91c1c;
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 1.2em;
+}
+
+.admin-eslatma {
+  grid-column: 1 / -1;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.admin-harakatlar {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.admin-tugma {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-tugma:hover {
+  background-color: var(--primary-dark);
+}
+
+.admin-tugma.ikkinchi {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.admin-satr {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+}
+
+.admin-satr-nomi {
+  flex: 1;
+  font-weight: 600;
+}
+
+.admin-qoshish {
+  background-color: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
 /* === Mobil moslashuvchanlik (600px dan tor ekranlarda) === */
 @media (max-width: 600px) {
   .header-inner {
@@ -326,5 +610,9 @@ a {
 
   .hero-subtitle {
     font-size: 0.95rem;
+  }
+
+  .admin-forma {
+    grid-template-columns: 1fr;
   }
 }

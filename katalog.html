@@ -17,7 +17,9 @@
         <a href="index.html" class="nav-link">Bosh sahifa</a>
         <a href="katalog.html" class="nav-link active">Katalog</a>
         <a href="index.html#mahsulotlar" class="nav-link">Ommabop</a>
-        <span class="nav-link savat-holati">Savat (<span id="savat-soni">0</span>) — <span id="savat-jami">0</span> so‘m</span>
+        <a href="admin.html" class="nav-link" id="adminLink">Admin kirish</a>
+        <a href="admin.html" class="nav-link admin-qoshish hidden" id="adminQoshish">＋ Mahsulot qo‘shish</a>
+        <a href="savat.html" class="nav-link savat-holati">Savat (<span id="savat-soni">0</span>) — <span id="savat-jami">0</span> so‘m</a>
       </nav>
     </div>
   </header>
@@ -36,103 +38,19 @@
     <section class="section">
       <h2 class="section-title">Toifa bo'yicha saralash</h2>
       <div class="categories">
-        <button type="button" class="category-pill active">Barchasi</button>
-        <button type="button" class="category-pill">Smartfonlar</button>
-        <button type="button" class="category-pill">Noutbuklar</button>
-        <button type="button" class="category-pill">Quloqchinlar</button>
-        <button type="button" class="category-pill">Aqlli soatlar</button>
-        <button type="button" class="category-pill">Aksessuarlar</button>
+        <button type="button" class="category-pill active" data-toifa="">Barchasi</button>
+        <button type="button" class="category-pill" data-toifa="Smartfonlar">Smartfonlar</button>
+        <button type="button" class="category-pill" data-toifa="Noutbuklar">Noutbuklar</button>
+        <button type="button" class="category-pill" data-toifa="Quloqchinlar">Quloqchinlar</button>
+        <button type="button" class="category-pill" data-toifa="Aqlli soatlar">Aqlli soatlar</button>
+        <button type="button" class="category-pill" data-toifa="Aksessuarlar">Aksessuarlar</button>
       </div>
     </section>
 
-    <!-- Katalog mahsulotlari to'ri -->
+    <!-- Katalog mahsulotlari: barcha kartochkalar script.js tomonidan yaratiladi -->
     <section id="katalog-royxat" class="section">
       <h2 class="section-title">Katalog</h2>
-      <div class="products-grid">
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">💻</div>
-            <p class="product-category">Noutbuklar</p>
-            <h3 class="product-title">ProBook Air 14</h3>
-            <p class="product-desc">16 GB RAM, 512 GB SSD, yengil alyuminiy korpus.</p>
-          </div>
-          <div>
-            <p class="product-price">9 450 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 787 500 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="ProBook Air 14" data-narx="9450000">Savatga</button>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">📱</div>
-            <p class="product-category">Smartfonlar</p>
-            <h3 class="product-title">Nova X12 Pro</h3>
-            <p class="product-desc">120 Hz AMOLED ekran, 256 GB xotira, tezkor quvvatlash.</p>
-          </div>
-          <div>
-            <p class="product-price">5 200 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 433 333 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="Nova X12 Pro" data-narx="5200000">Savatga</button>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">🎧</div>
-            <p class="product-category">Quloqchinlar</p>
-            <h3 class="product-title">SoundPure ANC</h3>
-            <p class="product-desc">Faol shovqinni bostirish va 40 soatlik batareya.</p>
-          </div>
-          <div>
-            <p class="product-price">1 150 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 95 833 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="SoundPure ANC" data-narx="1150000">Savatga</button>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">⌚</div>
-            <p class="product-category">Aqlli soatlar</p>
-            <h3 class="product-title">Pulse Watch S3</h3>
-            <p class="product-desc">Suvga chidamli korpus, yurak urishi va uyqu nazorati.</p>
-          </div>
-          <div>
-            <p class="product-price">1 690 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 140 833 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="Pulse Watch S3" data-narx="1690000">Savatga</button>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">⌨️</div>
-            <p class="product-category">Aksessuarlar</p>
-            <h3 class="product-title">MechKey K75</h3>
-            <p class="product-desc">Simsiz mexanik klaviatura, RGB yoritgich bilan.</p>
-          </div>
-          <div>
-            <p class="product-price">890 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 74 167 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="MechKey K75" data-narx="890000">Savatga</button>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div>
-            <div class="product-thumb">🖱️</div>
-            <p class="product-category">Aksessuarlar</p>
-            <h3 class="product-title">GlideMouse Pro</h3>
-            <p class="product-desc">Ergonomik shakl, jim bosiladigan tugmalar va Bluetooth.</p>
-          </div>
-          <div>
-            <p class="product-price">420 000 so'm</p>
-            <p class="product-nasiya">12 oyga: oyiga 35 000 so‘m</p>
-            <button type="button" class="product-btn" data-nomi="GlideMouse Pro" data-narx="420000">Savatga</button>
-          </div>
-        </article>
-      </div>
+      <div class="products-grid" id="katalog-grid"></div>
     </section>
   </main>
 
@@ -143,7 +61,7 @@
     </div>
   </footer>
 
-  <!-- Savat skripti -->
+  <!-- JSON'dan mahsulotlarni o'quvchi skript -->
   <script src="script.js"></script>
 </body>
 </html>

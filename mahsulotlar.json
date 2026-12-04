@@ -1,0 +1,92 @@
+[
+  {
+    "id": "probook-air-14",
+    "nomi": "ProBook Air 14",
+    "toifa": "Noutbuklar",
+    "narx": 9450000,
+    "rasm": "💻",
+    "tavsif": "16 GB RAM, 512 GB SSD, yengil alyuminiy korpus.",
+    "mashhur": true
+  },
+  {
+    "id": "nova-x12-pro",
+    "nomi": "Nova X12 Pro",
+    "toifa": "Smartfonlar",
+    "narx": 5200000,
+    "rasm": "📱",
+    "tavsif": "120 Hz AMOLED ekran, 256 GB xotira, tezkor quvvatlash.",
+    "mashhur": true
+  },
+  {
+    "id": "soundpure-anc",
+    "nomi": "SoundPure ANC",
+    "toifa": "Quloqchinlar",
+    "narx": 1150000,
+    "rasm": "🎧",
+    "tavsif": "Faol shovqinni bostirish va 40 soatlik batareya.",
+    "mashhur": true
+  },
+  {
+    "id": "pulse-watch-s3",
+    "nomi": "Pulse Watch S3",
+    "toifa": "Aqlli soatlar",
+    "narx": 1690000,
+    "rasm": "⌚",
+    "tavsif": "Suvga chidamli korpus, yurak urishi va uyqu nazorati.",
+    "mashhur": true
+  },
+  {
+    "id": "mechkey-k75",
+    "nomi": "MechKey K75",
+    "toifa": "Aksessuarlar",
+    "narx": 890000,
+    "rasm": "⌨️",
+    "tavsif": "Simsiz mexanik klaviatura, RGB yoritgich bilan.",
+    "mashhur": false
+  },
+  {
+    "id": "glidemouse-pro",
+    "nomi": "GlideMouse Pro",
+    "toifa": "Aksessuarlar",
+    "narx": 420000,
+    "rasm": "🖱️",
+    "tavsif": "Ergonomik shakl, jim bosiladigan tugmalar va Bluetooth.",
+    "mashhur": false
+  },
+  {
+    "id": "zenphone-9",
+    "nomi": "ZenPhone 9",
+    "toifa": "Smartfonlar",
+    "narx": 3750000,
+    "rasm": "📲",
+    "tavsif": "50 MP kamera, 5000 mAh batareya va 128 GB xotira.",
+    "mashhur": false
+  },
+  {
+    "id": "viewbook-16",
+    "nomi": "ViewBook 16",
+    "toifa": "Noutbuklar",
+    "narx": 12800000,
+    "rasm": "🖥️",
+    "tavsif": "16 dyuymli 4K ekran va kuchli grafik protsessor.",
+    "mashhur": false
+  },
+  {
+    "id": "nova-buds-air",
+    "nomi": "Nova Buds Air",
+    "toifa": "Quloqchinlar",
+    "narx": 650000,
+    "rasm": "🎙️",
+    "tavsif": "Kichik quti, 6 soat tinglash va tezkor ulanish.",
+    "mashhur": false
+  },
+  {
+    "id": "fitband-5",
+    "nomi": "FitBand 5",
+    "toifa": "Aqlli soatlar",
+    "narx": 790000,
+    "rasm": "⌚",
+    "tavsif": "Qadam, uyqu va mashg‘ulotlarni kuzatadigan yengil bilakuzuk.",
+    "mashhur": false
+  }
+]

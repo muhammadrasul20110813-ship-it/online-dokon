@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechMarket — Admin</title>
+  <!-- Umumiy stillar fayli -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header bo'limi -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">TechMarket</a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="katalog.html" class="nav-link">Katalog</a>
+        <a href="savat.html" class="nav-link">Savat</a>
+        <a href="admin.html" class="nav-link" id="adminLink">Admin kirish</a>
+        <a href="admin.html" class="nav-link admin-qoshish hidden" id="adminQoshish">＋ Mahsulot qo‘shish</a>
+        <a href="savat.html" class="nav-link savat-holati">Savat (<span id="savat-soni">0</span>) — <span id="savat-jami">0</span> so‘m</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Kirish qutisi -->
+    <section id="admin-kirish" class="section">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <h1 class="hero-title">Admin kirishi</h1>
+          <p class="hero-subtitle">Mahsulot qo‘shish uchun admin sifatida kiring.</p>
+        </div>
+      </div>
+      <div class="admin-karta">
+        <form id="admin-kirish-formasi" class="admin-forma">
+          <label for="admin-login">Login</label>
+          <input id="admin-login" type="text" value="muhammadrasul20110813" autocomplete="username">
+
+          <label for="admin-parol">Parol</label>
+          <input id="admin-parol" type="password" value="admin123" autocomplete="current-password">
+
+          <p id="admin-xato" class="admin-xato"></p>
+          <button type="submit" class="admin-tugma">Kirish</button>
+          <p class="admin-eslatma">Sizning admin hisobingiz: <b>muhammadrasul20110813</b> / <b>admin123</b>. Parolni panel ichida o‘zgartirishingiz mumkin.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Admin paneli -->
+    <section id="admin-panel" class="section hidden">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <h1 class="hero-title" id="admin-sarlavha">Assalomu alaykum, Muhammadrasul!</h1>
+          <p class="hero-subtitle">Mahsulot qo‘shish: rang, izoh va qo‘shimcha ma’lumotlarni to‘ldiring. Mahsulot darhol saytda ko‘rinadi.</p>
+        </div>
+      </div>
+
+      <div class="admin-karta">
+        <form id="yangi-mahsulot-formasi" class="admin-forma">
+          <label for="yangi-nomi">Nomi *</label>
+          <input id="yangi-nomi" type="text" placeholder="Masalan: Muzlatgich Arctic" required>
+
+          <label for="yangi-id">ID (bo‘sh qolsa nomidan yasaladi)</label>
+          <input id="yangi-id" type="text" placeholder="muzlatgich-arctic">
+
+          <label for="yangi-toifa">Toifa</label>
+          <select id="yangi-toifa">
+            <option>Smartfonlar</option>
+            <option>Noutbuklar</option>
+            <option>Quloqchinlar</option>
+            <option>Aqlli soatlar</option>
+            <option>Aksessuarlar</option>
+          </select>
+
+          <label for="yangi-narx">Narx (so‘m) *</label>
+          <input id="yangi-narx" type="number" min="1" step="1" placeholder="7200000" required>
+
+          <label for="yangi-rasm">Rasm (emoji yoki belgi)</label>
+          <input id="yangi-rasm" type="text" value="📦" maxlength="8">
+
+          <label for="yangi-rang">Mahsulot rangi</label>
+          <div class="rang-qatori">
+            <input id="yangi-rang" type="color" value="#1F6FEB">
+            <span>Rang kartochka va narxda ko‘rinadi</span>
+          </div>
+
+          <label for="yangi-tavsif">Tavsif (bir gap)</label>
+          <input id="yangi-tavsif" type="text" placeholder="Katta hajmli, kam energiya sarflaydi.">
+
+          <label for="yangi-izoh">Izoh (admin uchun qo‘shimcha)</label>
+          <input id="yangi-izoh" type="text" placeholder="Yetkazib berish 2 kun ichida.">
+
+          <label for="yangi-brend">Brend</label>
+          <input id="yangi-brend" type="text" placeholder="Arctic">
+
+          <label for="yangi-kafolat">Kafolat (oy)</label>
+          <input id="yangi-kafolat" type="number" min="0" placeholder="12">
+
+          <label for="yangi-chegirma">Chegirma (%)</label>
+          <input id="yangi-chegirma" type="number" min="0" max="90" placeholder="10">
+
+          <label for="yangi-omborda">Omborda (dona)</label>
+          <input id="yangi-omborda" type="number" min="0" placeholder="5">
+
+          <div class="belgi-qatori">
+            <label><input id="yangi-mashhur" type="checkbox"> Bosh sahifada mashhur qilish</label>
+            <label><input id="yangi-yangi" type="checkbox"> “Yangi” belgisini qo‘yish</label>
+          </div>
+
+          <div class="admin-harakatlar">
+            <button type="submit" class="admin-tugma">Mahsulotni saqlash</button>
+            <button type="button" class="admin-tugma ikkinchi" id="admin-eksport">JSON eksport qilish</button>
+            <button type="button" class="admin-tugma ikkinchi" id="admin-chiqish">Admin chiqish</button>
+          </div>
+        </form>
+      </div>
+
+      <h2 class="section-title">Qo‘shilgan mahsulotlar</h2>
+      <div id="admin-royxat" class="savat-royxat"></div>
+      <p class="admin-eslatma">Eksport qilingan <b>mahsulotlar.json</b> faylini sayt papkasiga yuklasangiz, mahsulotlar hamma uchun doimiy bo‘ladi.</p>
+
+      <!-- Admin hisob sozlamalari -->
+      <h2 class="section-title">Admin sozlamalari</h2>
+      <div class="admin-karta">
+        <form id="admin-sozlamalar-formasi" class="admin-forma">
+          <label for="sozlama-ism">Ko‘rsatiladigan ism</label>
+          <input id="sozlama-ism" type="text" value="Muhammadrasul">
+
+          <label for="sozlama-login">Login</label>
+          <input id="sozlama-login" type="text" value="muhammadrasul20110813" autocomplete="username">
+
+          <label for="sozlama-parol">Parol</label>
+          <input id="sozlama-parol" type="text" value="admin123" autocomplete="current-password">
+
+          <div class="admin-harakatlar">
+            <button type="submit" class="admin-tugma">Admin ma’lumotlarini saqlash</button>
+          </div>
+          <p class="admin-eslatma">Bu sozlamalar faqat shu brauzerda saqlanadi. Haqiqiy himoya uchun backend kerak.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer bo'limi -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TechMarket. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- JSON, savat va admin bilan ishlovchi skript -->
+  <script src="script.js"></script>
+</body>
+</html>
